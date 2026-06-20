@@ -1,6 +1,10 @@
 # AI-Based Autonomous Path Planning System
 
-A web-based prototype simulating autonomous vehicle navigation using the **A\* (A-Star)** pathfinding algorithm. Built for an Autonomous Systems internship certification project.
+> **Tamizhan Skills — AI Autonomous System Internship Project**
+> **Author:** Rethika
+> **Live Demo:** [https://spectacular-froyo-eaa023.netlify.app/](https://spectacular-froyo-eaa023.netlify.app/)
+
+A web-based prototype simulating autonomous vehicle navigation using the **A\* (A-Star)** pathfinding algorithm. Built as part of the **Tamizhan Skills AI Autonomous System Internship** certification project.
 
 ---
 
@@ -96,6 +100,11 @@ src/
 
 ## Internship Project Notes
 
+**Organization:** Tamizhan Skills
+**Program:** AI Autonomous System Internship
+**Author:** Rethika
+**Live Demo:** [https://spectacular-froyo-eaa023.netlify.app/](https://spectacular-froyo-eaa023.netlify.app/)
+
 This prototype demonstrates:
 - Graph search algorithms (A\*)
 - Real-time path visualization
@@ -103,3 +112,7 @@ This prototype demonstrates:
 - Professional UI/UX for engineering dashboards
 
 *No backend, database, ML training, ROS, or external APIs used.*
+
+---
+
+*© Rethika · Tamizhan Skills AI Autonomous System Internship*
